@@ -4,6 +4,25 @@
 
 Built by team AGI ("A Group of Individuals") for Introduction to Engineering (ENGR112) at Ashesi University, Fall 2026. Team of 7.
 
+
+
+https://github.com/user-attachments/assets/aadbb89d-c0d1-42d2-8cc1-fe52a077c889
+
+*mind that battery does not match final payload specifciations*
+
+
+
+
+https://github.com/user-attachments/assets/8547506e-4f3e-4564-8fcd-7b8205f63799
+
+
+
+
+https://github.com/user-attachments/assets/2ebf609a-17fb-40ab-a561-9dd9d946977f
+
+
+
+
 ## How it works
 
 ```mermaid
