@@ -2,7 +2,7 @@
 
 **An autonomous line-following car delivers a payload to a 4-servo robot arm, which finds the car and picks up and places the payload.**
 
-Built by team AGI ("A Group of Individuals") for Introduction to Engineering (ENGR112) at Ashesi University, Fall 2026. Team of 8.
+Built by team AGI ("A Group of Individuals") for Introduction to Engineering (ENGR112) at Ashesi University, Fall 2026. Team of 7.
 
 ## How it works
 
