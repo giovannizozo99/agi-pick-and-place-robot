@@ -4,8 +4,6 @@
 
 Built by team AGI ("A Group of Individuals") for Introduction to Engineering (ENGR112) at Ashesi University, Fall 2026. Team of 8.
 
-[PHOTO OR VIDEO GOES HERE]
-
 ## How it works
 
 ```mermaid
@@ -63,5 +61,5 @@ The structure was designed in SolidWorks, with 3D-printed (PLA) and plexiglass p
 - 3D-printed PLA and plexiglass body
 
 ## Code
-- `arm/[filename].ino`: sweeps with the ultrasonic sensor, detects the car, adjusts for edge detection, then picks up and places the payload
-- `car/[filename].ino`: follows the line, avoids tunnel walls, and stops on the stop line
+- `AGIRobotArmCode.ino`: sweeps with the ultrasonic sensor, detects the car, adjusts for edge detection, then picks up and places the payload
+- `FinalLineANDTunnel.ino`: follows the line, avoids tunnel walls, and stops on the stop line
