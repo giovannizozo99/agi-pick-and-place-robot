@@ -40,7 +40,7 @@ The structure was designed in SolidWorks, with 3D-printed (PLA) and plexiglass p
 ## Team
 | Name | Contribution |
 |---|---|
-| Giovanni Zozo | Arm code, calibration and testing, assembly, SolidWorks |
+| Giovanni | Arm code, calibration and testing, assembly, SolidWorks |
 | Joy | Arm and car programming, testing, circuits, assembly, SolidWorks |
 | Benetta | Circuits, assembly, car logic, project presentation, SolidWorks |
 | Sompa | Car and arm programming, assembly, 3D printing, SolidWorks, team meeting organiser |
